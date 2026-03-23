@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.outerbox{
+    height: 32rem;
+    width: 20rem;
+    background-color: #001011;
+    border-radius: 2rem;
+    margin-top: 5rem;
+}
+.result{
+    height: 5rem;
+    width: 100%;
+    background-color: #093A3E;
+    border-radius: 5px;
+}
+.number{
+   
+    background-color: #3AAFB9;
+    display: flex;
+    align-items: start;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+.digit{
+    height: 50px;
+    width: 50px;
+    background-color: yellowgreen;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+.digit:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.operations{
+    gap: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 10px;
+    padding-left: 5px;
+}
+.operation{
+    height: 50px;
+    width: 50px;
+    background-color: red;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+.operation:hover{
+     transform: scale(1.1);
+    cursor: pointer;
+}
+#enter{
+    height: 50px;
+    width:5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+#enter:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+#delet{
+    height: 20px;
+    width:3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+#delet:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.result{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: end;
+    font-size: 30px;
+}
